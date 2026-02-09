@@ -1,0 +1,21 @@
+name: AzoxNukePlugin
+version: 1.0.0
+main: com.azox.nuke.AzoxNukePlugin
+api-version: '1.21'
+authors: [Azox]
+commands:
+  nukeminecart:
+    description: Spawns 555 TNT minecarts on the looked-at block and fires a flaming arrow after 2 seconds.
+    usage: /nukeminecart
+    permission: azoxnuke.nukeminecart
+  nukecrystal:
+    description: Spawns 555 end crystals on the looked-at block and fires an arrow after 2 seconds.
+    usage: /nukecrystal
+    permission: azoxnuke.nukecrystal
+permissions:
+  azoxnuke.nukeminecart:
+    description: Allows usage of /nukeminecart
+    default: op
+  azoxnuke.nukecrystal:
+    description: Allows usage of /nukecrystal
+    default: op
