@@ -1,0 +1,19 @@
+name: AzoxMarket
+version: 1.0.0
+main: com.azox.market.AzoxMarketPlugin
+api-version: '1.21'
+authors: [Azox]
+commands:
+  market:
+    description: Market and auction management command
+    usage: /market <sell|buy|list|auction|bid>
+  trade:
+    description: Request player trade
+    usage: /trade <player>
+permissions:
+  azox.auction:
+    description: Allows creating auctions
+    default: op
+  azox.admin:
+    description: Receives trade logs and admin alerts
+    default: op
